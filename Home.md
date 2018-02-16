@@ -1,0 +1,1 @@
+Online transactional system that manages the backend of a USSD platform that allows agents to lend to clients. The platform manages the agents, clients, accounts held by agents, loans lent to clients and subsequent payments to the loans. The system also has a helpdesk system that allows support staff to manage agents and clients alike.
